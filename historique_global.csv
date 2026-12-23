@@ -1621,7 +1621,7 @@ vench;https://www.vench.fr/vente-167738-une-villa-a-usage-d-habitation-marseilla
 vench;https://www.vench.fr/vente-167735-un-appartement-pezenas.html;UN APPARTEMENT • 54,45m² • Pézenas;Appartement;25000.0;;;;34120;19/01/2027;54,45;;future;21/12/2026
 vench;https://www.vench.fr/vente-167697-une-chambre-de-service-paris-16eme.html;UNE chambre de service • 8,33m² • Paris 16ème;Appartement;20000.0;;;;75016;04/02/2027;8,33;;future;21/12/2026
 vench;https://www.vench.fr/vente-167704-un-terrain-frontignan.html;UN TERRAIN • 89m² • Frontignan;Terrain;50000.0;;;;34110;01/02/2027;89;;future;21/12/2026
-encheres_immo;https://encheres-immo.com/annonce/maison-nancy-4-pieces-136-m2-nancy-54000-2697;;Maison;90000.0;;;;54000;;136;4;inconnu;22/12/2026
+encheres_immo;https://encheres-immo.com/annonce/maison-nancy-4-pieces-136-m2-nancy-54000-2697;;Maison;90000.0;;;;54000;;136;4.0;inconnu;22/12/2026
 vench;https://www.vench.fr/vente-167763-une-maison-saint-denis.html;UNE MAISON • 165,64m² • Saint-Denis;Maison;280000.0;;;;93200;02/02/2027;165,64;;future;22/12/2026
 vench;https://www.vench.fr/vente-167764-un-appartement-et-emplacement-de-parking-saint-denis.html;UN APPARTEMENT ET EMPLACEMENT DE PARKING • Saint-Denis;Appartement;50000.0;;;;93210;02/02/2027;;;future;22/12/2026
 vench;https://www.vench.fr/vente-167767-un-appartement-et-un-emplacement-de-stationnement-n-34-limeil-brevannes.html;UN APPARTEMENT ET UN EMPLACEMENT DE STATIONNEMENT N° 34 • 69,84m² • Limeil-Brévannes;Appartement;25000.0;;;;94450;28/01/2027;69,84;;future;22/12/2026
@@ -1635,3 +1635,15 @@ vench;https://www.vench.fr/vente-167758-une-maison-a-usage-d-habitation-nyoiseau
 vench;https://www.vench.fr/vente-167757-une-maison-a-usage-d-habitation-bauge.html;UNE MAISON À USAGE D'HABITATION • Baugé;Maison;50000.0;;;;49150;05/01/2027;;;future;22/12/2026
 vench;https://www.vench.fr/vente-167759-deux-appartements-une-cave-et-un-garage-paris.html;DEUX APPARTEMENTS, UNE CAVE ET UN GARAGE • Paris;Appartement;10600000.0;;;;75016;21/01/2027;;;future;22/12/2026
 vench;https://www.vench.fr/vente-167756-une-maison-d-habitation-saint-usuge.html;UNE MAISON D'HABITATION • 93,47m² • Saint-Usuge;Maison;126500.0;;;;71500;19/01/2027;93,47;;future;22/12/2026
+vench;https://www.vench.fr/vente-167784-un-appartement-de-type-3-marseille.html;UN APPARTEMENT DE TYPE 3 • 61,5m² • Marseille;Appartement;105000.0;;;;13010;27/01/2027;61,5;;future;23/12/2026
+vench;https://www.vench.fr/vente-167785-un-ensemble-de-parcelles-de-terre-les-plans.html;UN ENSEMBLE DE PARCELLES DE TERRE • Les Plans;Terrain;12291.0;;;;30340;09/02/2027;;;future;23/12/2026
+vench;https://www.vench.fr/vente-167779-un-appartement-de-type-4-avec-cave-et-emplacement-de-parking-marseille.html;UN APPARTEMENT DE TYPE 4 AVEC CAVE ET EMPLACEMENT DE PARKING • 69,78m² • Marseille;Appartement;25000.0;;;;13011;10/02/2027;69,78;;future;23/12/2026
+vench;https://www.vench.fr/vente-167774-un-local-a-usage-de-bowling-evreux.html;UN LOCAL À USAGE DE BOWLING • 957,34m² • Evreux;Appartement;50000.0;;;;27000;01/02/2027;957,34;;future;23/12/2026
+vench;https://www.vench.fr/vente-167783-un-appartement-de-type-f4-marseille.html;UN APPARTEMENT DE TYPE F4 • 61,49m² • Marseille;Appartement;50000.0;;;;13004;03/02/2027;61,49;;future;23/12/2026
+vench;https://www.vench.fr/vente-167775-un-appartement-avec-cave-et-2-garages-souterain-champs-sur-marne.html;UN APPARTEMENT AVEC CAVE ET 2 GARAGES SOUTERAIN • Champs-sur-Marne;Appartement;25000.0;;;;77420;04/02/2027;;;future;23/12/2026
+vench;https://www.vench.fr/vente-167782-un-local-commercial-marseille.html;UN LOCAL COMMERCIAL • 369,99m² • Marseille;Local commercial;65000.0;;;;13005;03/02/2027;369,99;;future;23/12/2026
+vench;https://www.vench.fr/vente-167777-une-maison-a-usage-dhabitation-vitrolles.html;UNE MAISON À USAGE D’HABITATION • 116,81m² • Vitrolles;Maison;110000.0;;;;13127;08/02/2027;116,81;;future;23/12/2026
+vench;https://www.vench.fr/vente-167780-un-immeuble-a-usage-d-habitation-marseille.html;UN IMMEUBLE À USAGE D'HABITATION • 94,64m² • Marseille;Immeuble;70000.0;;;;13015;27/01/2027;94,64;;future;23/12/2026
+vench;https://www.vench.fr/vente-167776-une-maison-a-usage-d-habitation-saint-chamas.html;UNE MAISON À USAGE D'HABITATION • 254,6m² • Saint-Chamas;Maison;200000.0;;;;13250;08/02/2027;254,6;;future;23/12/2026
+vench;https://www.vench.fr/vente-167772-une-maison-dhabitation-de-6802-m-allery.html;Une MAISON D’HABITATION de 68,02 m² • Allery;Maison;15000.0;;;;80270;11/02/2027;68,02;;future;23/12/2026
+vench;https://www.vench.fr/vente-167773-une-maison-ancienne-evreux.html;UNE MAISON ANCIENNE • 209m² • Evreux;Maison;100000.0;;;;27000;27/01/2027;209;;future;23/12/2026
