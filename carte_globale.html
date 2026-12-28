@@ -25,7 +25,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_a5bbf91d85b04609f3a135495513c025 {
+                #map_947630ba57b21333fda382934739b585 {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -39,14 +39,14 @@
 <body>
     
     
-            <div class="folium-map" id="map_a5bbf91d85b04609f3a135495513c025" ></div>
+            <div class="folium-map" id="map_947630ba57b21333fda382934739b585" ></div>
         
 </body>
 <script>
     
     
-            var map_a5bbf91d85b04609f3a135495513c025 = L.map(
-                "map_a5bbf91d85b04609f3a135495513c025",
+            var map_947630ba57b21333fda382934739b585 = L.map(
+                "map_947630ba57b21333fda382934739b585",
                 {
                     center: [46.5, 2.5],
                     crs: L.CRS.EPSG3857,
@@ -64,7 +64,7 @@
 
         
     
-            var tile_layer_6d8fd00ce74ad0d74207b2222818d193 = L.tileLayer(
+            var tile_layer_e58282f9869a196ee5fbf8233a8ff525 = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -81,19 +81,59 @@
             );
         
     
-            tile_layer_6d8fd00ce74ad0d74207b2222818d193.addTo(map_a5bbf91d85b04609f3a135495513c025);
+            tile_layer_e58282f9869a196ee5fbf8233a8ff525.addTo(map_947630ba57b21333fda382934739b585);
         
     
-            var marker_be515858786f2e63411f98cb0a7593ce = L.marker(
-                [44.86288358383767, -0.583607252369566],
+            var marker_0bd5c3fbc46584e5bc000f8bff87b1e6 = L.marker(
+                [49.25354057262456, 4.0551079757832245],
                 {
   "draggable": null,
   "autoPan": null,
 }
-            ).addTo(map_a5bbf91d85b04609f3a135495513c025);
+            ).addTo(map_947630ba57b21333fda382934739b585);
         
     
-            var icon_8164ec7552be9ce1c5bc8d4a8ab8fdb2 = L.AwesomeMarkers.icon(
+            var icon_88825339fb108e52d6066fe3b646cea1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+            marker_0bd5c3fbc46584e5bc000f8bff87b1e6.setIcon(icon_88825339fb108e52d6066fe3b646cea1);
+        
+    
+        var popup_0de3437a5a85bc3b4b089c3176508696 = L.popup({
+  "maxWidth": 300,
+  "autoClose": null,
+  "closeOnClick": null,
+});
+
+        
+            
+                var html_58d9ff3b3c92114fe2f73bcde421a3dc = $(`<div id="html_58d9ff3b3c92114fe2f73bcde421a3dc" style="width: 100.0%; height: 100.0%;"><b>costes — Maison</b><br><br>📆 Rente : 812.0 €/mois<br>💼 Bouquet : 38536.0 €<br>👴 Age : 66.0 ans<br>📍 CP : 51100<br><br>📝 53 % de décote Viager occupé Ref. : 422651046 Maison - 4 pièces - 160m² proche de Reims (51100) Homme, 66 ans Bouquet FAI 38 536 € Rente 812 €/mois Va<br><br><a href="https://www.costes-viager.com/acheter/marne-51/pouillon/maison-4pieces-422651046" target="_blank">Voir annonce</a></div>`)[0];
+                popup_0de3437a5a85bc3b4b089c3176508696.setContent(html_58d9ff3b3c92114fe2f73bcde421a3dc);
+            
+        
+
+        marker_0bd5c3fbc46584e5bc000f8bff87b1e6.bindPopup(popup_0de3437a5a85bc3b4b089c3176508696)
+        ;
+
+        
+    
+    
+            var marker_99991435facab919904e77dc6c9e8b0d = L.marker(
+                [43.22152730063653, 5.635399195523936],
+                {
+  "draggable": null,
+  "autoPan": null,
+}
+            ).addTo(map_947630ba57b21333fda382934739b585);
+        
+    
+            var icon_7b897cf444082c7b29a5117e2ad4dc8d = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -102,10 +142,10 @@
   "extraClasses": "fa-rotate-0",
 }
             );
-            marker_be515858786f2e63411f98cb0a7593ce.setIcon(icon_8164ec7552be9ce1c5bc8d4a8ab8fdb2);
+            marker_99991435facab919904e77dc6c9e8b0d.setIcon(icon_7b897cf444082c7b29a5117e2ad4dc8d);
         
     
-        var popup_4c7c840a9e5c76a015d69989f1293f9c = L.popup({
+        var popup_85b0b0448c32a07f66949208008ab9e2 = L.popup({
   "maxWidth": 300,
   "autoClose": null,
   "closeOnClick": null,
@@ -113,39 +153,79 @@
 
         
             
-                var html_e968f9d538a332539e4c569053097dfc = $(`<div id="html_e968f9d538a332539e4c569053097dfc" style="width: 100.0%; height: 100.0%;"><b>costes — Appartement</b><br><br>📆 Rente : 1764.0 €/mois<br>💼 Bouquet : 120229.0 €<br>👴 Age : 89.0 ans<br>📍 CP : 33000<br><br>📝 20 % de décote Viager occupé Ref. : 422633482 Appartement - 2 pièces - 52m² Bordeaux (33000) Homme, 89 ans Bouquet FAI 120 229 € Rente 1 764 €/mois Va<br><br><a href="https://www.costes-viager.com/acheter/gironde-33/bordeaux/appartement-2pieces-422633482" target="_blank">Voir annonce</a></div>`)[0];
-                popup_4c7c840a9e5c76a015d69989f1293f9c.setContent(html_e968f9d538a332539e4c569053097dfc);
+                var html_c66233ea0905ee635d5607561a61461b = $(`<div id="html_c66233ea0905ee635d5607561a61461b" style="width: 100.0%; height: 100.0%;"><b>costes — Appartement</b><br><br>💼 Bouquet : 118998.0 €<br>👴 Age : 66.0 ans<br>📍 CP : 13600<br><br>📝 40 % de décote Vente en nue propriété Ref. : 422613323 Appartement - 1 pièces - 36m² La Ciotat (13600) Homme, 66 ans Bouquet FAI 118 998 € Valeur du b<br><br><a href="https://www.costes-viager.com/acheter/bouches-du-rhone-13/ciotat/appartement-1piece-422613323" target="_blank">Voir annonce</a></div>`)[0];
+                popup_85b0b0448c32a07f66949208008ab9e2.setContent(html_c66233ea0905ee635d5607561a61461b);
             
         
 
-        marker_be515858786f2e63411f98cb0a7593ce.bindPopup(popup_4c7c840a9e5c76a015d69989f1293f9c)
+        marker_99991435facab919904e77dc6c9e8b0d.bindPopup(popup_85b0b0448c32a07f66949208008ab9e2)
         ;
 
         
     
     
-            var marker_c57d12eac9bd47c11e6c41a66fa3af12 = L.marker(
-                [43.12904669539215, 6.016160399491593],
+            var marker_1f73aa2dd11081bb36603747364bd669 = L.marker(
+                [43.70315758943409, 7.252811928378465],
                 {
   "draggable": null,
   "autoPan": null,
 }
-            ).addTo(map_a5bbf91d85b04609f3a135495513c025);
+            ).addTo(map_947630ba57b21333fda382934739b585);
         
     
-            var icon_189b310e526f2a6e069fa5cef2b3544a = L.AwesomeMarkers.icon(
+            var icon_1715470d5a07b73770c716cb56f6dce6 = L.AwesomeMarkers.icon(
                 {
-  "markerColor": "blue",
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+            marker_1f73aa2dd11081bb36603747364bd669.setIcon(icon_1715470d5a07b73770c716cb56f6dce6);
+        
+    
+        var popup_c2e950bfb6c767406d2cbc962555d39a = L.popup({
+  "maxWidth": 300,
+  "autoClose": null,
+  "closeOnClick": null,
+});
+
+        
+            
+                var html_52b41d61c39bb30775250dcdb8dc2656 = $(`<div id="html_52b41d61c39bb30775250dcdb8dc2656" style="width: 100.0%; height: 100.0%;"><b>vench — Autre</b><br><br>💰 Prix : 20000.0 €<br>📅 Vente : 11/02/2027<br>📍 CP : 06200<br><br>📝 UN LOCAL À USAGE DE GARAGE PARTICULIER ET UNE AIRE DE STATIONNEMENT • Nice<br><br><a href="https://www.vench.fr/vente-167835-un-local-a-usage-de-garage-particulier-et-une-aire-de-stationnement-nice.html" target="_blank">Voir annonce</a></div>`)[0];
+                popup_c2e950bfb6c767406d2cbc962555d39a.setContent(html_52b41d61c39bb30775250dcdb8dc2656);
+            
+        
+
+        marker_1f73aa2dd11081bb36603747364bd669.bindPopup(popup_c2e950bfb6c767406d2cbc962555d39a)
+        ;
+
+        
+    
+    
+            var marker_bc73fd61eea1656064d7923cc5c097d7 = L.marker(
+                [43.70315758943409, 7.252811928378465],
+                {
+  "draggable": null,
+  "autoPan": null,
+}
+            ).addTo(map_947630ba57b21333fda382934739b585);
+        
+    
+            var icon_25ecf600415b6fc9b0c4aa23da7c6b3a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
   "iconColor": "white",
   "icon": "building",
   "prefix": "fa",
   "extraClasses": "fa-rotate-0",
 }
             );
-            marker_c57d12eac9bd47c11e6c41a66fa3af12.setIcon(icon_189b310e526f2a6e069fa5cef2b3544a);
+            marker_bc73fd61eea1656064d7923cc5c097d7.setIcon(icon_25ecf600415b6fc9b0c4aa23da7c6b3a);
         
     
-        var popup_874e6d22efd35e03bf6f9f2a0e794c8c = L.popup({
+        var popup_4f87f4bf88efa69c0d37a5758cf21907 = L.popup({
   "maxWidth": 300,
   "autoClose": null,
   "closeOnClick": null,
@@ -153,92 +233,12 @@
 
         
             
-                var html_ca7d62ab043d414e46ee105b7d2fc3c5 = $(`<div id="html_ca7d62ab043d414e46ee105b7d2fc3c5" style="width: 100.0%; height: 100.0%;"><b>costes — Appartement</b><br><br>📆 Rente : 422.0 €/mois<br>💼 Bouquet : 65378.0 €<br>👴 Age : 72.0 ans<br>📍 CP : 83130<br><br>📝 47 % de décote Viager occupé Ref. : 422083168 Appartement - 2 pièces - 47m² La Garde (83130) Homme, 72 ans Bouquet FAI 65 378 € Rente 422 €/mois Valeu<br><br><a href="https://www.costes-viager.com/acheter/var-83/garde/appartement-2pieces-422083168" target="_blank">Voir annonce</a></div>`)[0];
-                popup_874e6d22efd35e03bf6f9f2a0e794c8c.setContent(html_ca7d62ab043d414e46ee105b7d2fc3c5);
+                var html_8bb953a1dfbcd9e102f908da8ebdd014 = $(`<div id="html_8bb953a1dfbcd9e102f908da8ebdd014" style="width: 100.0%; height: 100.0%;"><b>vench — Appartement</b><br><br>💰 Prix : 30000.0 €<br>📐 Surface : 75,61 m²<br>📅 Vente : 28/01/2027<br>📍 CP : 06200<br><br>📝 UN APPARTEMENT AVEC UN GARAGE ET UNE CAVE • 75,61m² • Nice<br><br><a href="https://www.vench.fr/vente-167834-un-appartement-avec-un-garage-et-une-cave-nice.html" target="_blank">Voir annonce</a></div>`)[0];
+                popup_4f87f4bf88efa69c0d37a5758cf21907.setContent(html_8bb953a1dfbcd9e102f908da8ebdd014);
             
         
 
-        marker_c57d12eac9bd47c11e6c41a66fa3af12.bindPopup(popup_874e6d22efd35e03bf6f9f2a0e794c8c)
-        ;
-
-        
-    
-    
-            var marker_fb7107a60a5e44ce37e8173e874ea2ab = L.marker(
-                [47.4419723668894, -2.4127424816921508],
-                {
-  "draggable": null,
-  "autoPan": null,
-}
-            ).addTo(map_a5bbf91d85b04609f3a135495513c025);
-        
-    
-            var icon_b8a9806e5b83e2ae3e82ab72e9c7c4fe = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "purple",
-  "iconColor": "white",
-  "icon": "home",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-            marker_fb7107a60a5e44ce37e8173e874ea2ab.setIcon(icon_b8a9806e5b83e2ae3e82ab72e9c7c4fe);
-        
-    
-        var popup_fb2bc1d8a33e54e14858e137d4d19474 = L.popup({
-  "maxWidth": 300,
-  "autoClose": null,
-  "closeOnClick": null,
-});
-
-        
-            
-                var html_8705e906ca97c9a5b648010b986ac2fe = $(`<div id="html_8705e906ca97c9a5b648010b986ac2fe" style="width: 100.0%; height: 100.0%;"><b>vench — Maison</b><br><br>💰 Prix : 35000.0 €<br>📅 Vente : 05/02/2027<br>📍 CP : 44410<br><br>📝 UNE MAISON D'HABITATION • La Chapelle-des-Marais<br><br><a href="https://www.vench.fr/vente-167791-une-maison-d-habitation-la-chapelle-des-marais.html" target="_blank">Voir annonce</a></div>`)[0];
-                popup_fb2bc1d8a33e54e14858e137d4d19474.setContent(html_8705e906ca97c9a5b648010b986ac2fe);
-            
-        
-
-        marker_fb7107a60a5e44ce37e8173e874ea2ab.bindPopup(popup_fb2bc1d8a33e54e14858e137d4d19474)
-        ;
-
-        
-    
-    
-            var marker_8e2bbeb59518d194d303127dcda8256f = L.marker(
-                [44.86288358383767, -0.583607252369566],
-                {
-  "draggable": null,
-  "autoPan": null,
-}
-            ).addTo(map_a5bbf91d85b04609f3a135495513c025);
-        
-    
-            var icon_3410846e6761a7839ebee8ab3ba89b08 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "purple",
-  "iconColor": "white",
-  "icon": "home",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-            marker_8e2bbeb59518d194d303127dcda8256f.setIcon(icon_3410846e6761a7839ebee8ab3ba89b08);
-        
-    
-        var popup_510eab69c7c0275373bfbbe5d924fb0e = L.popup({
-  "maxWidth": 300,
-  "autoClose": null,
-  "closeOnClick": null,
-});
-
-        
-            
-                var html_a32afd64e9de7a6e3b834f33ff8e784e = $(`<div id="html_a32afd64e9de7a6e3b834f33ff8e784e" style="width: 100.0%; height: 100.0%;"><b>vench — Autre</b><br><br>💰 Prix : 60000.0 €<br>📅 Vente : 11/02/2027<br>📍 CP : 33000<br><br>📝 DES COMBLES EN TRAVAUX AVEC TERRASSE EXTÉRIEURE • Bordeaux<br><br><a href="https://www.vench.fr/vente-167789-des-combles-en-travaux-avec-terrasse-exterieure-bordeaux.html" target="_blank">Voir annonce</a></div>`)[0];
-                popup_510eab69c7c0275373bfbbe5d924fb0e.setContent(html_a32afd64e9de7a6e3b834f33ff8e784e);
-            
-        
-
-        marker_8e2bbeb59518d194d303127dcda8256f.bindPopup(popup_510eab69c7c0275373bfbbe5d924fb0e)
+        marker_bc73fd61eea1656064d7923cc5c097d7.bindPopup(popup_4f87f4bf88efa69c0d37a5758cf21907)
         ;
 
         
