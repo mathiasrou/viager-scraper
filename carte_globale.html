@@ -25,7 +25,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_31d325bb78deba94f13f0d0691c330a8 {
+                #map_3abb845190262ac85730dce9b680dd53 {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -39,14 +39,14 @@
 <body>
     
     
-            <div class="folium-map" id="map_31d325bb78deba94f13f0d0691c330a8" ></div>
+            <div class="folium-map" id="map_3abb845190262ac85730dce9b680dd53" ></div>
         
 </body>
 <script>
     
     
-            var map_31d325bb78deba94f13f0d0691c330a8 = L.map(
-                "map_31d325bb78deba94f13f0d0691c330a8",
+            var map_3abb845190262ac85730dce9b680dd53 = L.map(
+                "map_3abb845190262ac85730dce9b680dd53",
                 {
                     center: [46.5, 2.5],
                     crs: L.CRS.EPSG3857,
@@ -64,7 +64,7 @@
 
         
     
-            var tile_layer_124822b602a4669d2e5ed1ada2c8fbc2 = L.tileLayer(
+            var tile_layer_61989ba41a910684bb9c448d3d3e58b2 = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -81,19 +81,59 @@
             );
         
     
-            tile_layer_124822b602a4669d2e5ed1ada2c8fbc2.addTo(map_31d325bb78deba94f13f0d0691c330a8);
+            tile_layer_61989ba41a910684bb9c448d3d3e58b2.addTo(map_3abb845190262ac85730dce9b680dd53);
         
     
-            var marker_faff30223ed683e83f292cbd7ea0d511 = L.marker(
-                [43.21854058541655, 5.550322415439023],
+            var marker_74a5ece370e26543bcefd75c7fa3f3a5 = L.marker(
+                [48.57906528603657, -2.069620880982897],
                 {
   "draggable": null,
   "autoPan": null,
 }
-            ).addTo(map_31d325bb78deba94f13f0d0691c330a8);
+            ).addTo(map_3abb845190262ac85730dce9b680dd53);
         
     
-            var icon_5cf0518ada4e352febd56db62a666ab5 = L.AwesomeMarkers.icon(
+            var icon_f33d84a09fcef2ee46aa1558e36aef3c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "leaf",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+            marker_74a5ece370e26543bcefd75c7fa3f3a5.setIcon(icon_f33d84a09fcef2ee46aa1558e36aef3c);
+        
+    
+        var popup_478f6d7521f4a7576290b7f767372313 = L.popup({
+  "maxWidth": 300,
+  "autoClose": null,
+  "closeOnClick": null,
+});
+
+        
+            
+                var html_cc778f9d5f9d25830442b88068ca31c7 = $(`<div id="html_cc778f9d5f9d25830442b88068ca31c7" style="width: 100.0%; height: 100.0%;"><b>vench — Terrain</b><br><br>💰 Prix : 40000.0 €<br>📅 Vente : 27/01/2027<br>📍 CP : 35730<br><br>📝 UN TERRAIN À BÂTIR NON VIABILISÉ • Pleurtuit<br><br><a href="https://www.vench.fr/vente-167865-un-terrain-a-batir-non-viabilise-pleurtuit.html" target="_blank">Voir annonce</a></div>`)[0];
+                popup_478f6d7521f4a7576290b7f767372313.setContent(html_cc778f9d5f9d25830442b88068ca31c7);
+            
+        
+
+        marker_74a5ece370e26543bcefd75c7fa3f3a5.bindPopup(popup_478f6d7521f4a7576290b7f767372313)
+        ;
+
+        
+    
+    
+            var marker_7bac1a474e4e8e9bc0515944e86f5e1a = L.marker(
+                [47.749377453443294, -3.3800851794175437],
+                {
+  "draggable": null,
+  "autoPan": null,
+}
+            ).addTo(map_3abb845190262ac85730dce9b680dd53);
+        
+    
+            var icon_b0eed95aab466fc2e447cae21f2495da = L.AwesomeMarkers.icon(
                 {
   "markerColor": "purple",
   "iconColor": "white",
@@ -102,10 +142,10 @@
   "extraClasses": "fa-rotate-0",
 }
             );
-            marker_faff30223ed683e83f292cbd7ea0d511.setIcon(icon_5cf0518ada4e352febd56db62a666ab5);
+            marker_7bac1a474e4e8e9bc0515944e86f5e1a.setIcon(icon_b0eed95aab466fc2e447cae21f2495da);
         
     
-        var popup_68ce3a37d3ea7986397ada78644e0769 = L.popup({
+        var popup_72ee4d578babacd958f19b673196bf83 = L.popup({
   "maxWidth": 300,
   "autoClose": null,
   "closeOnClick": null,
@@ -113,39 +153,39 @@
 
         
             
-                var html_5855bfdb626c468642f8a83ec97742c2 = $(`<div id="html_5855bfdb626c468642f8a83ec97742c2" style="width: 100.0%; height: 100.0%;"><b>vench — Appartement</b><br><br>💰 Prix : 250000.0 €<br>📐 Surface : 67,79 m²<br>📅 Vente : 17/02/2027<br>📍 CP : 13260<br><br>📝 UN APPARTEMENT ET UNE CAVE • 67,79m² • Cassis<br><br><a href="https://www.vench.fr/vente-167857-un-appartement-et-une-cave-cassis.html" target="_blank">Voir annonce</a></div>`)[0];
-                popup_68ce3a37d3ea7986397ada78644e0769.setContent(html_5855bfdb626c468642f8a83ec97742c2);
+                var html_0fe1b2e02644552a88d923b50ad3e1fc = $(`<div id="html_0fe1b2e02644552a88d923b50ad3e1fc" style="width: 100.0%; height: 100.0%;"><b>vench — Appartement</b><br><br>💰 Prix : 190000.0 €<br>📅 Vente : 25/01/2027<br>📍 CP : 56100<br><br>📝 UN APPARTEMENT EN DUPLEX AVEC CAVE • Lorient<br><br><a href="https://www.vench.fr/vente-167872-un-appartement-en-duplex-avec-cave-lorient.html" target="_blank">Voir annonce</a></div>`)[0];
+                popup_72ee4d578babacd958f19b673196bf83.setContent(html_0fe1b2e02644552a88d923b50ad3e1fc);
             
         
 
-        marker_faff30223ed683e83f292cbd7ea0d511.bindPopup(popup_68ce3a37d3ea7986397ada78644e0769)
+        marker_7bac1a474e4e8e9bc0515944e86f5e1a.bindPopup(popup_72ee4d578babacd958f19b673196bf83)
         ;
 
         
     
     
-            var marker_841afe9f744b78501c650d11765ea11f = L.marker(
-                [43.64698019843824, 7.0984221783685255],
+            var marker_c45d7927e1be4f8c09e7f7e13d591d67 = L.marker(
+                [47.92027503081173, -3.96454826634543],
                 {
   "draggable": null,
   "autoPan": null,
 }
-            ).addTo(map_31d325bb78deba94f13f0d0691c330a8);
+            ).addTo(map_3abb845190262ac85730dce9b680dd53);
         
     
-            var icon_08d92dc25d08fe080e27a89e116c50e3 = L.AwesomeMarkers.icon(
+            var icon_d6eaf3208792a89c09250d4435a77b15 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "purple",
   "iconColor": "white",
-  "icon": "building",
+  "icon": "industry",
   "prefix": "fa",
   "extraClasses": "fa-rotate-0",
 }
             );
-            marker_841afe9f744b78501c650d11765ea11f.setIcon(icon_08d92dc25d08fe080e27a89e116c50e3);
+            marker_c45d7927e1be4f8c09e7f7e13d591d67.setIcon(icon_d6eaf3208792a89c09250d4435a77b15);
         
     
-        var popup_260ae6ad49ced7e65496287439a0f6ca = L.popup({
+        var popup_50f911b6abc0e390a639fa27c044105d = L.popup({
   "maxWidth": 300,
   "autoClose": null,
   "closeOnClick": null,
@@ -153,107 +193,27 @@
 
         
             
-                var html_0d2f1b39485435bcd36468cd97fabb5a = $(`<div id="html_0d2f1b39485435bcd36468cd97fabb5a" style="width: 100.0%; height: 100.0%;"><b>vench — Appartement</b><br><br>💰 Prix : 15000.0 €<br>📐 Surface : 19 m²<br>📅 Vente : 11/02/2027<br>📍 CP : 06270<br><br>📝 UN STUDIO AVEC PARKING ET CAVE • 19m² • Villeneuve-Loubet<br><br><a href="https://www.vench.fr/vente-167853-un-studio-avec-parking-et-cave-villeneuve-loubet.html" target="_blank">Voir annonce</a></div>`)[0];
-                popup_260ae6ad49ced7e65496287439a0f6ca.setContent(html_0d2f1b39485435bcd36468cd97fabb5a);
+                var html_030805b165e90d1f800a421352968aec = $(`<div id="html_030805b165e90d1f800a421352968aec" style="width: 100.0%; height: 100.0%;"><b>vench — Immeuble</b><br><br>💰 Prix : 500000.0 €<br>📅 Vente : 15/01/2027<br>📍 CP : 29940<br><br>📝 UNE PROPRIÉTÉ BÂTIE • La Forêt-Fouesnant<br><br><a href="https://www.vench.fr/vente-167867-une-propriete-batie-la-foret-fouesnant.html" target="_blank">Voir annonce</a></div>`)[0];
+                popup_50f911b6abc0e390a639fa27c044105d.setContent(html_030805b165e90d1f800a421352968aec);
             
         
 
-        marker_841afe9f744b78501c650d11765ea11f.bindPopup(popup_260ae6ad49ced7e65496287439a0f6ca)
+        marker_c45d7927e1be4f8c09e7f7e13d591d67.bindPopup(popup_50f911b6abc0e390a639fa27c044105d)
         ;
 
         
     
     
-            var marker_aeb79df901355d84bfccde9338446fdd = L.marker(
-                [43.57867872553315, 7.060381414206189],
+            var marker_5c0529a4934a7490b0a870410904c400 = L.marker(
+                [48.59711225278991, -3.821448273883472],
                 {
   "draggable": null,
   "autoPan": null,
 }
-            ).addTo(map_31d325bb78deba94f13f0d0691c330a8);
+            ).addTo(map_3abb845190262ac85730dce9b680dd53);
         
     
-            var icon_d118fa63e2636301bbe9aae4f25317ea = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "purple",
-  "iconColor": "white",
-  "icon": "building",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-            marker_aeb79df901355d84bfccde9338446fdd.setIcon(icon_d118fa63e2636301bbe9aae4f25317ea);
-        
-    
-        var popup_20359459785cd9d398a9fd3e7e12889a = L.popup({
-  "maxWidth": 300,
-  "autoClose": null,
-  "closeOnClick": null,
-});
-
-        
-            
-                var html_4ca9fd3e0fc807786132d131d3c85a36 = $(`<div id="html_4ca9fd3e0fc807786132d131d3c85a36" style="width: 100.0%; height: 100.0%;"><b>vench — Appartement</b><br><br>💰 Prix : 70000.0 €<br>📐 Surface : 102,59 m²<br>📅 Vente : 18/02/2027<br>📍 CP : 06220<br><br>📝 DEUX APPARTEMENTS • 102,59m² • Vallauris<br><br><a href="https://www.vench.fr/vente-167849-deux-appartements-vallauris.html" target="_blank">Voir annonce</a></div>`)[0];
-                popup_20359459785cd9d398a9fd3e7e12889a.setContent(html_4ca9fd3e0fc807786132d131d3c85a36);
-            
-        
-
-        marker_aeb79df901355d84bfccde9338446fdd.bindPopup(popup_20359459785cd9d398a9fd3e7e12889a)
-        ;
-
-        
-    
-    
-            var marker_7926488f5847f8f186f7a9634306ef1d = L.marker(
-                [43.58232741771358, 7.104839069976144],
-                {
-  "draggable": null,
-  "autoPan": null,
-}
-            ).addTo(map_31d325bb78deba94f13f0d0691c330a8);
-        
-    
-            var icon_86c9d8502a7642cf91a7881d78f0caec = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "purple",
-  "iconColor": "white",
-  "icon": "building",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-            marker_7926488f5847f8f186f7a9634306ef1d.setIcon(icon_86c9d8502a7642cf91a7881d78f0caec);
-        
-    
-        var popup_0777d40e6960bcd187ad745ab5f86135 = L.popup({
-  "maxWidth": 300,
-  "autoClose": null,
-  "closeOnClick": null,
-});
-
-        
-            
-                var html_554d770657e56e4c9dea3ead086c5db9 = $(`<div id="html_554d770657e56e4c9dea3ead086c5db9" style="width: 100.0%; height: 100.0%;"><b>vench — Appartement</b><br><br>💰 Prix : 85000.0 €<br>📐 Surface : 29,84 m²<br>📅 Vente : 18/02/2027<br>📍 CP : 06600<br><br>📝 UN APPARTEMENT DE TYPE T 1BIS • 29,84m² • Antibes<br><br><a href="https://www.vench.fr/vente-167854-un-appartement-de-type-t-1bis-antibes.html" target="_blank">Voir annonce</a></div>`)[0];
-                popup_0777d40e6960bcd187ad745ab5f86135.setContent(html_554d770657e56e4c9dea3ead086c5db9);
-            
-        
-
-        marker_7926488f5847f8f186f7a9634306ef1d.bindPopup(popup_0777d40e6960bcd187ad745ab5f86135)
-        ;
-
-        
-    
-    
-            var marker_30a1ee6edae6e6db3d4d3baa79322130 = L.marker(
-                [43.64698019843824, 7.0984221783685255],
-                {
-  "draggable": null,
-  "autoPan": null,
-}
-            ).addTo(map_31d325bb78deba94f13f0d0691c330a8);
-        
-    
-            var icon_e79c70c5f6a99c6469b61a5ebf49e5f7 = L.AwesomeMarkers.icon(
+            var icon_731e4ef1531dd195a8e86aeb0290f83d = L.AwesomeMarkers.icon(
                 {
   "markerColor": "purple",
   "iconColor": "white",
@@ -262,10 +222,10 @@
   "extraClasses": "fa-rotate-0",
 }
             );
-            marker_30a1ee6edae6e6db3d4d3baa79322130.setIcon(icon_e79c70c5f6a99c6469b61a5ebf49e5f7);
+            marker_5c0529a4934a7490b0a870410904c400.setIcon(icon_731e4ef1531dd195a8e86aeb0290f83d);
         
     
-        var popup_b3e01579d68a24808d5f85440e1c7a13 = L.popup({
+        var popup_c63861a4591c75cc37004dd9054ee1f7 = L.popup({
   "maxWidth": 300,
   "autoClose": null,
   "closeOnClick": null,
@@ -273,132 +233,12 @@
 
         
             
-                var html_625e4bbac8b6491dadfe80395db652c7 = $(`<div id="html_625e4bbac8b6491dadfe80395db652c7" style="width: 100.0%; height: 100.0%;"><b>vench — Autre</b><br><br>💰 Prix : 40000.0 €<br>📅 Vente : 11/02/2027<br>📍 CP : 06270<br><br>📝 UN BOX • Villeneuve-Loubet<br><br><a href="https://www.vench.fr/vente-167851-un-box-villeneuve-loubet.html" target="_blank">Voir annonce</a></div>`)[0];
-                popup_b3e01579d68a24808d5f85440e1c7a13.setContent(html_625e4bbac8b6491dadfe80395db652c7);
+                var html_81514f9b5113947dde7694ee29f63f16 = $(`<div id="html_81514f9b5113947dde7694ee29f63f16" style="width: 100.0%; height: 100.0%;"><b>vench — Maison</b><br><br>💰 Prix : 100000.0 €<br>📅 Vente : 19/01/2027<br>📍 CP : 29600<br><br>📝 UNE MAISON À USAGE D'HABITATION • Saint-Martin-des-Champs<br><br><a href="https://www.vench.fr/vente-167866-une-maison-a-usage-d-habitation-saint-martin-des-champs.html" target="_blank">Voir annonce</a></div>`)[0];
+                popup_c63861a4591c75cc37004dd9054ee1f7.setContent(html_81514f9b5113947dde7694ee29f63f16);
             
         
 
-        marker_30a1ee6edae6e6db3d4d3baa79322130.bindPopup(popup_b3e01579d68a24808d5f85440e1c7a13)
-        ;
-
-        
-    
-    
-            var marker_59f6be71eb10cd331f1e98dad868e7bf = L.marker(
-                [43.34619507378667, 5.1586678825575305],
-                {
-  "draggable": null,
-  "autoPan": null,
-}
-            ).addTo(map_31d325bb78deba94f13f0d0691c330a8);
-        
-    
-            var icon_69c8740aede591d991962e0a489951e2 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "purple",
-  "iconColor": "white",
-  "icon": "building",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-            marker_59f6be71eb10cd331f1e98dad868e7bf.setIcon(icon_69c8740aede591d991962e0a489951e2);
-        
-    
-        var popup_70de9f0fbe62325baa4a384f05b2ef94 = L.popup({
-  "maxWidth": 300,
-  "autoClose": null,
-  "closeOnClick": null,
-});
-
-        
-            
-                var html_03bf7e2e3250efbb336c91ba1c6f12b2 = $(`<div id="html_03bf7e2e3250efbb336c91ba1c6f12b2" style="width: 100.0%; height: 100.0%;"><b>vench — Appartement</b><br><br>💰 Prix : 330000.0 €<br>📐 Surface : 129,81 m²<br>📅 Vente : 08/02/2027<br>📍 CP : 13620<br><br>📝 UN APPARTEMENT DE TYPE 3 EN DUPLEX • 129,81m² • Carry-le-Rouet<br><br><a href="https://www.vench.fr/vente-167858-un-appartement-de-type-3-en-duplex-carry-le-rouet.html" target="_blank">Voir annonce</a></div>`)[0];
-                popup_70de9f0fbe62325baa4a384f05b2ef94.setContent(html_03bf7e2e3250efbb336c91ba1c6f12b2);
-            
-        
-
-        marker_59f6be71eb10cd331f1e98dad868e7bf.bindPopup(popup_70de9f0fbe62325baa4a384f05b2ef94)
-        ;
-
-        
-    
-    
-            var marker_c199588ceff71b839d61d95b48dc2be0 = L.marker(
-                [43.76383949161098, 7.457612770134973],
-                {
-  "draggable": null,
-  "autoPan": null,
-}
-            ).addTo(map_31d325bb78deba94f13f0d0691c330a8);
-        
-    
-            var icon_9954460162e825191089782cedb4a2e8 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "purple",
-  "iconColor": "white",
-  "icon": "building",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-            marker_c199588ceff71b839d61d95b48dc2be0.setIcon(icon_9954460162e825191089782cedb4a2e8);
-        
-    
-        var popup_35f5561953b60070edc989424daadb59 = L.popup({
-  "maxWidth": 300,
-  "autoClose": null,
-  "closeOnClick": null,
-});
-
-        
-            
-                var html_b26ca40ecd20290fe9ac87f69284b1e3 = $(`<div id="html_b26ca40ecd20290fe9ac87f69284b1e3" style="width: 100.0%; height: 100.0%;"><b>vench — Appartement</b><br><br>💰 Prix : 50000.0 €<br>📅 Vente : 04/02/2027<br>📍 CP : 06190<br><br>📝 UN STUDIO • Roquebrune-Cap-Martin<br><br><a href="https://www.vench.fr/vente-167841-un-studio-roquebrune-cap-martin.html" target="_blank">Voir annonce</a></div>`)[0];
-                popup_35f5561953b60070edc989424daadb59.setContent(html_b26ca40ecd20290fe9ac87f69284b1e3);
-            
-        
-
-        marker_c199588ceff71b839d61d95b48dc2be0.bindPopup(popup_35f5561953b60070edc989424daadb59)
-        ;
-
-        
-    
-    
-            var marker_4d9b411a68d7a5578b7c60bb176e33b7 = L.marker(
-                [43.58232741771358, 7.104839069976144],
-                {
-  "draggable": null,
-  "autoPan": null,
-}
-            ).addTo(map_31d325bb78deba94f13f0d0691c330a8);
-        
-    
-            var icon_15898dc025fafc1ae524aa1586988aad = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "purple",
-  "iconColor": "white",
-  "icon": "building",
-  "prefix": "fa",
-  "extraClasses": "fa-rotate-0",
-}
-            );
-            marker_4d9b411a68d7a5578b7c60bb176e33b7.setIcon(icon_15898dc025fafc1ae524aa1586988aad);
-        
-    
-        var popup_9c8fb8c3ec3ae7df199e5a59126bd2d0 = L.popup({
-  "maxWidth": 300,
-  "autoClose": null,
-  "closeOnClick": null,
-});
-
-        
-            
-                var html_bdb5fee707c65399722c26cc468a2630 = $(`<div id="html_bdb5fee707c65399722c26cc468a2630" style="width: 100.0%; height: 100.0%;"><b>vench — Appartement</b><br><br>💰 Prix : 258500.0 €<br>📐 Surface : 46,57 m²<br>📅 Vente : 11/02/2027<br>📍 CP : 06600<br><br>📝 UN APPARTEMENT AVEC UN GARAGE ET UNE CAVE • 46,57m² • Antibes<br><br><a href="https://www.vench.fr/vente-167842-un-appartement-avec-un-garage-et-une-cave-antibes.html" target="_blank">Voir annonce</a></div>`)[0];
-                popup_9c8fb8c3ec3ae7df199e5a59126bd2d0.setContent(html_bdb5fee707c65399722c26cc468a2630);
-            
-        
-
-        marker_4d9b411a68d7a5578b7c60bb176e33b7.bindPopup(popup_9c8fb8c3ec3ae7df199e5a59126bd2d0)
+        marker_5c0529a4934a7490b0a870410904c400.bindPopup(popup_c63861a4591c75cc37004dd9054ee1f7)
         ;
 
         
